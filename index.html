@@ -711,24 +711,7 @@ h2 em.pel{color:var(--teal)}
 @keyframes bgxf{0%{opacity:0;translate:0 14px;scale:.8}30%,65%{opacity:.4;translate:0 0;scale:1}100%{opacity:0;translate:0 -16px;scale:.9}}
 @media(max-width:700px){.bgx i{width:19px;height:19px}}
 </style>
-<div class="tp" id="tp"><ul id="tpl">
-<li><button type="button" data-f="p" style="font-family:'Fredoka',sans-serif">Perruna<small>Fredoka + Nunito</small></button></li>
-<li><button type="button" data-f="g" style="font-family:'Instrument Serif',serif">Dogma<small>Instrument Serif + Figtree</small></button></li>
-<li><button type="button" data-f="a" style="font-family:'Cormorant Garamond',serif">Clásica<small>Cormorant + Jost</small></button></li>
-<li><button type="button" data-f="b" style="font-family:'Playfair Display',serif">Editorial<small>Playfair + DM Sans</small></button></li>
-<li><button type="button" data-f="c" style="font-family:'Outfit',sans-serif">Moderna<small>Outfit</small></button></li>
-<li><button type="button" data-f="d" style="font-family:'DM Serif Display',serif">Cálida<small>DM Serif + Nunito Sans</small></button></li>
-<li><button type="button" data-f="e" style="font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;font-weight:600">Condensada<small>Barlow Condensed</small></button></li>
-</ul><button type="button" id="tpb" aria-expanded="false">Aa Tipografía</button></div>
 <script>
-(function(){
-  var h=document.documentElement,tp=document.getElementById('tp'),b=document.getElementById('tpb');
-  function set(f){h.dataset.f=f;[].slice.call(document.querySelectorAll('#tpl button')).forEach(function(x){x.setAttribute('aria-pressed',x.dataset.f===f)});try{localStorage.setItem('dogma-f3',f)}catch(e){}}
-  try{var sv=localStorage.getItem('dogma-f3');if(sv)h.dataset.f=sv}catch(e){}
-  set(h.dataset.f);
-  b.addEventListener('click',function(){var o=tp.classList.toggle('on');b.setAttribute('aria-expanded',o)});
-  [].slice.call(document.querySelectorAll('#tpl button')).forEach(function(x){x.addEventListener('click',function(){set(x.dataset.f)})});
-})();
 
 (function(){var h2=document.querySelector('#sobre h2');h2.setAttribute('aria-label',h2.textContent);h2.innerHTML=h2.textContent.replace(/[oO]/,function(c){return c}).replace(/([^<>\s])(?=[^<>]*(<|$))/g,function(m,c,o,s){return m});})();
 (function(){var h=document.getElementById('hero'),svg=h.querySelector('svg');
